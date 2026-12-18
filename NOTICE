@@ -1,0 +1,39 @@
+AL15 Flow Studio (successor of AL15 Flow Builder)
+Copyright 2026 Frank Populoh
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This software is not an official ifm product and is not released, supported
+or maintained by ifm electronic gmbh. "ifm" and the ifm logo are trademarks of
+ifm electronic gmbh; their use does not imply endorsement. Other names
+(e.g. IO-Link, moneo, Node-RED) may be trademarks of their respective owners.
+
+The program itself uses only the Python standard library. The Windows EXE
+built with PyInstaller additionally contains, each under its own license:
+- Python (Python Software Foundation License)
+- Tcl/Tk (BSD-style Tcl/Tk license)
+- PyInstaller bootloader (GPL with an exception that permits distribution
+  of the bundled program under its own license)
+
+The release ZIP additionally contains, in the folder "Paletten", an offline
+bundle of the Node-RED palette @flowfuse/node-red-dashboard (Dashboard 2.0),
+Copyright FlowFuse Inc., licensed under the Apache License, Version 2.0
+(file Paletten/<name>-LICENSE.txt). It is passed on as the offline bundle for
+the AL15 (tgz) and installed into Node-RED on the AL15 on request. The bundled
+npm dependencies inside the archive are each under their own license; the
+license files are contained in the archive (node_modules/*/LICENSE, for the
+AL15 bundles inside payload.tar.gz).
+
+It also contains, in the same folder and under the same conditions:
+- node-red-contrib-opcua (OPC UA), offline bundle for the AL15, Copyright 2015
+  Valmet Automation Inc., Apache License, Version 2.0
+- node-red-contrib-aedes (MQTT broker), MIT License
+Their license texts are in Paletten/<name>-LICENSE.txt.
+
+The program file and the EXE contain (embedded, base64) the Node-RED palette
+node-red-contrib-al15 (AL15 in / get / out / config), Copyright (c) 2026
+node-red-contrib-al15 authors, licensed under the MIT License. It is passed on
+unmodified as an npm package (tgz) and installed into Node-RED on the AL15 when
+"Transfer to AL15" finds it missing or outdated. Its license text is contained
+in the package (package/LICENSE) and, in the release ZIP, in
+Paletten/node-red-contrib-al15-<version>-LICENSE.txt.

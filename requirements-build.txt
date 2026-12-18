@@ -1,0 +1,2 @@
+# Nur zum Bauen der EXE noetig – das Programm selbst nutzt nur die Python-Standardbibliothek.
+pyinstaller>=6.0

@@ -1,0 +1,31 @@
+AL15 Flow Studio {version}
+==========================
+
+DEUTSCH
+-------
+Start: {exe} doppelklicken – keine Python-Installation nötig.
+Handbuch: {pdf_de} (auch im Programm: F1).
+Einstellungen und IODD-Cache liegen in %APPDATA%\AL15FlowStudio.
+Ordner Paletten: Offline-Paletten Dashboard 2.0 (@flowfuse/node-red-dashboard 1.34.0, Apache-2.0) und OPC UA (node-red-contrib-opcua 0.2.355, Apache-2.0) mit allen Abhängigkeiten. Nicht entpacken – das Studio installiert sie bei „Auf AL15 übertragen“, falls die Flows sie brauchen und sie in Node-RED auf dem AL15 fehlen (etwa eine halbe Minute je Palette). MQTT-Broker (node-red-contrib-aedes 1.4.0, MIT) für eine Installation von Hand. Ordner neben der EXE lassen. Dazu node-red-contrib-al15 als tgz für eine Installation von Hand.
+Prozessdaten: über die Palette node-red-contrib-al15 (MIT). Sie ist im Programm enthalten; „Auf AL15 übertragen“ installiert oder aktualisiert sie automatisch und startet Node-RED bei Bedarf neu.
+Schnellstart: AL15 verbinden („gettree laden“), Wizard durchgehen, „Auf AL15 übertragen …“ – Details im Handbuch, Kapitel „Schnellstart“.
+
+Haftungsausschluss
+Diese Software ist kein offizielles ifm-Produkt. Das AL15 Flow Studio wird ausschließlich zu Demonstrations- und Evaluierungszwecken bereitgestellt. Es wurde als internes Werkzeug / Prototyp entwickelt, um Konfigurationsabläufe zu vereinfachen und mögliche Ansätze für die Geräteeinrichtung zu zeigen.
+
+Diese Software wird von ifm weder freigegeben noch unterstützt oder gepflegt. Sie ist nicht nach offiziellen Produkt-, Qualitäts- oder Sicherheitsstandards getestet. Die Anwendung ist nicht digital signiert; Betriebssystem oder Virenschutz können daher beim Start eine Warnung anzeigen. Die Nutzung erfolgt vollständig auf eigenes Risiko.
+
+
+ENGLISH
+-------
+Start: double-click {exe} – no Python installation needed.
+Manual: {pdf_en} (also in the program: F1).
+Settings and IODD cache are stored in %APPDATA%\AL15FlowStudio.
+Folder Paletten: offline palettes Dashboard 2.0 (@flowfuse/node-red-dashboard 1.34.0, Apache-2.0) and OPC UA (node-red-contrib-opcua 0.2.355, Apache-2.0) with all dependencies. Do not unpack – the Studio installs them with "Transfer to AL15" if the flows need them and they are missing in Node-RED on the AL15 (about half a minute per palette). MQTT broker (node-red-contrib-aedes 1.4.0, MIT) for a manual install. Keep the folder next to the EXE. Also node-red-contrib-al15 as tgz for a manual install.
+Process data: via the palette node-red-contrib-al15 (MIT). It is contained in the program; "Transfer to AL15" installs or updates it automatically and restarts Node-RED if needed.
+Quick start: connect the AL15 ("Load gettree"), go through the wizard, "Transfer to AL15 …" – details in the manual, chapter "Quick start".
+
+Disclaimer
+This software is not an official ifm product. The AL15 Flow Studio is provided for demonstration and evaluation purposes only. It has been developed as an internal/prototype tool to simplify configuration workflows and showcase possible approaches for device setup.
+
+This software is not released, supported, or maintained by ifm. It is not tested according to official product quality or security standards. The application is not digitally signed, which means your operating system or antivirus software may display a warning when starting it. Use of this tool is entirely at your own risk.

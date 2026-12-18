@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Build (PyInstaller, Release)
+build/
+dist/
+*.spec
+*.exe
+*.zip
+
+# Laufzeit-Dateien, die nicht ins Repository gehoeren
+iodd_cache/
+*.log
+al15builder.json
+al15studio.json
+al15flowrestore.json
+uebersetzung_offen.txt
+AL15_Flow_Builder_*.html
+AL15_Flow_Builder_*.pdf
+AL15_Flow_Studio_*.html
+AL15_Flow_Studio_*.pdf
+NodeRED_Sicherung_*.json
+flows*.json
+
+# Offline-Paletten (2.4): gross, kommen nur ins Release-ZIP (siehe paletten/LIESMICH.md)
+paletten/*.tgz
+paletten/*.sha256
+paletten/alt/
+al15_sicherung/
+
+# Nur lokal: interne Notizen, Messungen, ifm-Beschreibungsdatei
+KONZEPT.md
+AENDERUNGEN.md
+al1590_description.yaml
+tools/messung_*.json
+docs/moneo_vorschau/
+docs/anordnung_*.png
