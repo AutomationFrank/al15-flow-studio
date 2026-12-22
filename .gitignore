@@ -24,9 +24,7 @@ AL15_Flow_Studio_*.pdf
 NodeRED_Sicherung_*.json
 flows*.json
 
-# Offline-Paletten (2.4): gross, kommen nur ins Release-ZIP (siehe paletten/LIESMICH.md)
-paletten/*.tgz
-paletten/*.sha256
+# Offline-Paletten: tgz, .sha256 und Lizenz liegen im Repository (paletten/), alte Versionen nicht
 paletten/alt/
 al15_sicherung/
 

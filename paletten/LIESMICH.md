@@ -4,7 +4,8 @@
 in den Ordner `Paletten/` des Release-ZIP. Das Studio findet sie dort neben der EXE und installiert
 sie bei „Auf AL15 übertragen“, wenn sie in Node-RED auf dem AL15 fehlen.
 
-Die tgz-Dateien selbst stehen nicht im Repository (`.gitignore`). Erwartet werden Offline-Bundles
+Die tgz-Dateien liegen mit Prüfsumme (`.sha256`) und Lizenztext (`<Name>-LICENSE.txt`) hier im Repository –
+zum Bauen aus dem Quellcode und für eine Installation von Hand über den Paletten-Manager von Node-RED. Es sind Offline-Bundles
 (npm pack mit allen Abhängigkeiten, Node-RED 4.1 / Node.js 22 / ARM64), z. B.:
 
 - `flowfuse-node-red-dashboard-1.34.0-al15.1.1.tgz` + `.sha256` – @flowfuse/node-red-dashboard (Apache-2.0), 27 Node-Typen

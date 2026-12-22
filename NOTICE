@@ -15,7 +15,8 @@ built with PyInstaller additionally contains, each under its own license:
 - PyInstaller bootloader (GPL with an exception that permits distribution
   of the bundled program under its own license)
 
-The release ZIP additionally contains, in the folder "Paletten", an offline
+The release ZIP (folder "Paletten") and the repository (folder "paletten")
+additionally contain an offline
 bundle of the Node-RED palette @flowfuse/node-red-dashboard (Dashboard 2.0),
 Copyright FlowFuse Inc., licensed under the Apache License, Version 2.0
 (file Paletten/<name>-LICENSE.txt). It is passed on as the offline bundle for

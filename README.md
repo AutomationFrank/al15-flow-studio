@@ -88,7 +88,7 @@ Installiert PyInstaller (`requirements-build.txt`), erzeugt die Handbücher als 
 | `tools/geraetetest.py` | Test am echten AL15 (Werte, Logik, Seiten) |
 | `tools/fix_bundle.py` | Offline-Paletten für den AL15 umbauen |
 | `tools/testprojekt/` | Beispielprojekt (Dashboard und Logik) |
-| `paletten/` | Ablage für die Offline-Paletten beim Bauen (nicht im Repository, siehe `paletten/LIESMICH.md`) |
+| `paletten/` | Offline-Paletten für den AL15 (Dashboard 2.0, OPC UA, MQTT-Broker, node-red-contrib-al15) mit Prüfsumme und Lizenz, siehe `paletten/LIESMICH.md` |
 | `release/LIESMICH.txt` | Vorlage für die Kurzanleitung in der ZIP |
 | `docs/` | Bilder für dieses README |
 

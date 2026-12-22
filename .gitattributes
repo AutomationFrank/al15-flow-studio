@@ -4,3 +4,5 @@
 *.bat text eol=crlf
 *.txt text eol=crlf
 *.png binary
+*.tgz binary
+*.sha256 text eol=lf
